@@ -1,0 +1,7 @@
+{
+  "name": "video-digest",
+  "owner": { "name": "video-digest" },
+  "plugins": [
+    { "name": "video-digest", "source": "./", "description": "Download, frame-grab and transcribe videos so Claude can watch them." }
+  ]
+}

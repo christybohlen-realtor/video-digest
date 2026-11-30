@@ -1,0 +1,5 @@
+{
+  "name": "video-digest",
+  "description": "Download a video from a link, grab frames, transcribe the audio, and let Claude watch it. Can turn what a video teaches into a new skill.",
+  "version": "1.0.0"
+}
